@@ -17,7 +17,11 @@
     <!-- Font Awesome -->
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
+<style>
+#hero .hero-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+#hero .hero-btns .btn{margin:0;text-align:center;padding:.8rem 1.35rem}
+@media(max-width:768px){#hero .hero-btns{flex-direction:column}}
+</style></head>
 
 <body>
 
@@ -33,8 +37,7 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="resumes.html">Résumés</a></li>
                 <li><a href="#contact" class="btn-nav">Contact</a></li>
-        <div class="section-divider"></div>
-        <h3>Areas of Focus</h3>
+            </ul>
             <div class="menu-toggle">
                 <i class="fas fa-bars"></i>
             </div>
@@ -69,6 +72,8 @@
                     <a href="consulting-capabilities.html" class="btn">
                         Explore My Consulting Capabilities
                     </a>
+
+                    <a href="resumes.html" class="btn btn-outline">View Résumés</a>
 
                     <a href="#contact"
                         class="btn btn-outline">
