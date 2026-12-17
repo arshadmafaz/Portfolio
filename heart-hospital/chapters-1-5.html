@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heart Hospital | A Decade of Digital Transformation · Chapters 1–5</title><style>
+*{box-sizing:border-box}body{margin:0;background:#e1e7ed;font:15px Arial,sans-serif}nav{background:#0b1120;color:white;position:sticky;top:0;z-index:2;box-shadow:0 2px 8px #0002}header{max-width:1100px;margin:auto;display:flex;align-items:center;gap:10px;padding:14px;flex-wrap:wrap}strong{margin-right:auto;line-height:1.5}small{display:block;color:#91d9fa;letter-spacing:1px;font-weight:500}select,button,a{font:600 14px Arial;background:#151e32;border:1px solid #509dc5;color:white;border-radius:6px;padding:10px 13px;cursor:pointer;text-decoration:none}select{max-width:min(90vw,235px)}a{background:#7dd3fc;color:#0b1120}main{width:min(100%,1000px);margin:auto}section{position:relative;aspect-ratio:210/297;margin:18px auto;background:white;box-shadow:0 4px 14px #142f4926;scroll-margin-top:95px}section img,section svg{position:absolute;width:100%;height:100%;top:0;left:0;display:block}section svg{fill:transparent;user-select:text}text::selection{background:#278cfa55;color:transparent}@media(max-width:760px){nav{position:static}strong{width:100%}select{max-width:100%;width:100%}section{scroll-margin:0}}
+@page{size:A4 portrait;margin:0}
+@media print{html,body,main{margin:0;padding:0;width:210mm;background:white}nav,section svg{display:none}section{margin:0;padding:0;width:210mm;height:296.9mm;box-shadow:none;break-inside:avoid;break-after:page;page-break-after:always}section:last-child{break-after:auto;page-break-after:auto}}
+header{max-width:1280px}.back{color:#7dd3fc;background:transparent}#progress{padding:22px;text-align:center}section,section span{scroll-margin-top:160px!important}@media(max-width:760px){section,section span{scroll-margin-top:0!important}}@media print{#progress{display:none}}</style></head><body><nav><header><a class="back" href="../resumes.html#decade">← Back to Résumés</a><strong>Heart Hospital · A Decade of Digital Transformation<small>CHAPTERS 1–5 &nbsp; / &nbsp; 23 PAGES &nbsp; / &nbsp; A4 PORTRAIT</small></strong><select disabled aria-label="Select chapter" onchange="if(this.value)document.getElementById(this.value).scrollIntoView();this.selectedIndex=0"><option value="">Jump to chapter</option><option value="p1">1. Oracle Health Enterprise Modernization</option><option value="p4">2. Enterprise Clinical Integration &amp; Interoperability</option><option value="p8">3. Enterprise Infrastructure Modernization</option><option value="p12">4. Business Continuity &amp; Disaster Recovery</option><option value="p18">5. Cybersecurity, Technology Risk &amp; Infrastructure Protection</option></select><button disabled onclick="window.print()">Print A4</button><a download="Heart-Hospital-Chapters-1-5.pdf" href="Heart-Hospital-Chapters-1-5.pdf">Download PDF</a></header></nav><p id="progress" role="status">Loading A4 pages…</p><main></main><script>
+(async()=>{
+const status=document.querySelector('#progress');
+try{
+ const res=await fetch('pages-1-5.bin');
+ if(!res.ok)throw Error();
+ const stream=res.body.pipeThrough(new DecompressionStream('gzip'));
+ const main=document.querySelector('main');
+ main.innerHTML=await new Response(stream).text();
+ document.querySelector('select').disabled=false;
+ await Promise.all([...main.querySelectorAll('img')].map(img=>img.decode()));
+ document.querySelector('button').disabled=false;
+ status.remove()
+}catch(e){status.textContent='The preview could not load completely. Use Download PDF to view or print every page.'}
+})();
+</script></body></html>
