@@ -21,6 +21,7 @@
 #hero .hero-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
 #hero .hero-btns .btn{margin:0;text-align:center;padding:.8rem 1.35rem}
 @media(max-width:768px){#hero .hero-btns{flex-direction:column}}
+@media(min-width:769px){#header .nav-links{gap:clamp(10px,1.5vw,24px)}#header nav{flex-wrap:wrap;row-gap:10px}#header .nav-links{flex-wrap:wrap}#header .nav-links a{white-space:nowrap}}
 </style></head>
 
 <body>
@@ -35,6 +36,7 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#services">Consulting Services</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="ai.html">AI Portfolio</a></li>
                 <li><a href="resumes.html">Résumés</a></li>
                 <li><a href="#contact" class="btn-nav">Contact</a></li>
             </ul>
@@ -360,6 +362,7 @@
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
+                <div class="project-card"><a href="ai.html#architecture"><img src="architecture.jpg" alt="Explore the RAG architecture" style="width:100%;height:auto;border-radius:10px;margin-bottom:16px"></a><h3>Enterprise AI Knowledge Management</h3><p>Explore how I tested policy search, revision control and access permissions with a cloud-based RAG prototype.</p><a style="color:#38bdf8" href="ai.html">View AI portfolio →</a></div>
                 <div class="project-card">
                     <h3>PLICS Implementation</h3>
                     <p>Led the implementation of Patient Level Information & Costing Systems (PLICS) as part of
@@ -449,3 +452,4 @@
 </body>
 
 </html>
+
