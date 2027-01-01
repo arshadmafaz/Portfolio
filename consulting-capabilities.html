@@ -17,7 +17,13 @@
     <!-- Font Awesome -->
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
+<style>
+ @media(min-width:769px){#header{padding-left:4%;padding-right:4%}#header nav.container{max-width:1440px}#header .nav-links{display:flex;gap:clamp(10px,1.1vw,20px);flex-wrap:wrap;justify-content:center;align-items:center}#header .nav-links a{white-space:nowrap;font-size:clamp(13px,1.08vw,16px)}#header .logo{white-space:nowrap}#header nav{gap:14px;flex-wrap:nowrap}}
+ @media(min-width:769px) and (max-width:1150px){#header{padding-top:12px;padding-bottom:12px}#header nav{flex-direction:column;gap:6px}#header .nav-links{gap:6px 14px}#header .btn-nav{padding:3px 9px}#hero{padding-top:160px}}
+ @media(max-width:768px){#header .nav-links{max-height:78vh;overflow-y:auto}}
+ .solution-feature{display:flex;flex-wrap:wrap;align-items:center;gap:22px;background:linear-gradient(120deg,#17273e,#103248);border:1px solid #365b72;padding:clamp(20px,3vw,34px);border-radius:18px;margin-bottom:32px;text-align:left}
+ .solution-feature img{width:88px;border-radius:18px}.solution-feature div{flex:1 1 300px}.solution-feature h3{font-size:1.45rem;margin-bottom:8px}.solution-feature p{color:#c7d8eb;margin-bottom:13px}.solution-feature a{display:inline-block;font-weight:600;color:#70e5d6;margin:4px 22px 4px 0}
+ </style></head>
 
 <body>
 
@@ -46,6 +52,7 @@
                 </a>
             </li>
 
+            <li><a href="/products/">Products &amp; Solutions</a></li>
             <li>
                 <a href="#capabilities">Capabilities</a>
             </li>
@@ -61,9 +68,9 @@
         </ul>
 
         <!-- Mobile Menu -->
-        <div class="menu-toggle">
+        <button type="button" class="menu-toggle" style="background:transparent;border:none;font-size:16px;color:white">Menu 
             <i class="fas fa-bars"></i>
-        </div>
+        </button>
 
     </nav>
 </header>
@@ -780,6 +787,7 @@
     <section id="projects">
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
+            <article class="solution-feature" id="projectm360"><img src="/projectm360/projectm360-check.jpg" alt="ProjectM 360" width="88" height="88"><div><h3>Project Management &amp; Delivery Governance</h3><p>Use ProjectM 360 to see how project teams define scope, assign responsibilities and document decisions. Try the interactive example for building a work breakdown structure.</p><a href="/projectm360/">ProjectM 360 documentation →</a><a href="/products/?product=projectm360#example">Try the example →</a><a href="/products/">All products &amp; solutions →</a></div></article>
             <div class="projects-grid">
                 <div class="project-card">
                     <h3>PLICS Implementation</h3>
